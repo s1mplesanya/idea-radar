@@ -1,0 +1,111 @@
+{
+  "profile": {
+    "name": "AI + Hardware Maker",
+    "past_projects": [
+      "Голосовой AI через аналоговую рацию Baofeng + Arduino Nano PTT",
+      "Настольный 1-дюймовый экранчик-компаньон на ESP32",
+      "Локальный голосовой и камера-агент на Mac"
+    ],
+    "hardware_and_stack": [
+      "MacBook",
+      "iPhone",
+      "ESP32",
+      "Arduino Nano",
+      "макетка, реле, датчики, кнопки, мелкая электроника",
+      "аналоговая рация Baofeng",
+      "Python",
+      "Flutter",
+      "Swift (Core ML / Vision)",
+      "OpenAI Realtime / Vision",
+      "локальный Whisper / локальные VLM/LLM"
+    ],
+    "goal": "Необычные, визуально цепляющие AI + Hardware / Edge / Mobile штуки с вау-кадром в первые 2 секунды Reels/TikTok/Threads, прототип которых реально собрать за 1–2 вечера (4–10 часов).",
+    "anti_patterns": [
+      "Очередной скучный SaaS, CRM, B2B-дашборд или todo-лист",
+      "Обычный текстовый чат-бот или тонкая обёртка над API без физического/визуального вау-эффекта",
+      "Стартапы на полгода, сложные 6-слойные PCB под заказ или дорогой промышленный ЧПУ",
+      "Сухие бенчмарки моделей, новости корпораций и квантизации весов без прикладного демо"
+    ]
+  },
+  "sources": {
+    "window_hours": 72,
+    "reddit": {
+      "enabled": true,
+      "provider": "arctic_shift",
+      "subreddits": [
+        "esp32",
+        "arduino",
+        "DIYelectronics",
+        "hardware",
+        "SideProject",
+        "LocalLLaMA",
+        "InternetIsBeautiful"
+      ],
+      "limit_per_sub": 60
+    },
+    "hackernews": {
+      "enabled": true,
+      "min_points": 12,
+      "limit": 50
+    },
+    "hackaday": {
+      "enabled": true,
+      "pages": 2
+    },
+    "hackster": {
+      "enabled": true,
+      "limit": 30
+    }
+  },
+  "prefilter": {
+    "max_candidates": 36,
+    "max_per_subsource": 9,
+    "min_title_len": 14
+  },
+  "scoring": {
+    "model": "gpt-6-luna",
+    "card_model": "gpt-6-luna",
+    "reasoning_score": "none",
+    "reasoning_cards": "low",
+    "max_cost_usd": 0.05,
+    "top_n": 5,
+    "runner_ups_n": 10,
+    "weights": {
+      "visual_hook": 0.35,
+      "weekend_feasibility": 0.25,
+      "novelty": 0.2,
+      "remix_potential": 0.2
+    },
+    "pricing_per_1m": {
+      "gpt-6-luna": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "gpt-5-nano": {
+        "input": 0.05,
+        "output": 0.4
+      },
+      "gpt-5-mini": {
+        "input": 0.25,
+        "output": 2.0
+      },
+      "gpt-4.1-nano": {
+        "input": 0.1,
+        "output": 0.4
+      },
+      "gpt-4.1-mini": {
+        "input": 0.4,
+        "output": 1.6
+      },
+      "gemini-2.5-flash-lite": {
+        "input": 0.1,
+        "output": 0.4
+      },
+      "gemini-2.5-flash": {
+        "input": 0.3,
+        "output": 2.5
+      }
+    },
+    "min_feasibility_for_top5": 5.0
+  }
+}
